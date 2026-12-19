@@ -1,0 +1,22 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Environment variables
+.env
+
+# IDE settings
+.vscode/
+.idea/
